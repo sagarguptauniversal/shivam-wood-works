@@ -1,0 +1,52 @@
+{
+  "name": "Shivam Wood Works",
+  "short_name": "SWW",
+  "description": "Traditional wooden household products & industrial wooden components — Bhiwandi, Maharashtra",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FEF9F5",
+  "theme_color": "#322216",
+  "orientation": "portrait-primary",
+  "categories": ["business", "shopping", "manufacturing"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Product Catalogue",
+      "short_name": "Catalogue",
+      "url": "/#products",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Contact Workshop",
+      "short_name": "Contact",
+      "url": "/#contact",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Shivam Wood Works ERP",
+  "short_name": "SWW ERP",
+  "description": "Mobile-first business management & employee portal for Shivam Wood Works",
+  "start_url": "/erp",
+  "scope": "/erp",
+  "display": "standalone",
+  "background_color": "#FEF9F5",
+  "theme_color": "#322216",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

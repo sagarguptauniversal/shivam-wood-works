@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#322216" />
+  <title>Offline | Shivam Wood Works</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #FEF9F5;
+      color: #21150D;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+    .card {
+      max-width: 360px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #E9DFD2;
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: 0 12px 32px -12px rgba(50, 34, 22, 0.12);
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      background: #FEF9F5;
+      border: 1px solid rgba(190, 155, 88, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo img { width: 54px; height: 54px; object-fit: contain; }
+    h1 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    p { font-size: 13px; color: #57534E; line-height: 1.5; margin-bottom: 22px; }
+    .btn {
+      display: inline-block;
+      background: #322216;
+      color: #FEF9F5;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <img src="/logo.webp" alt="Shivam Wood Works" />
+    </div>
+    <h1>You're Currently Offline</h1>
+    <p>Please check your internet connection and try again to access Shivam Wood Works and live availability.</p>
+    <button class="btn" onclick="window.location.reload()">Try Again</button>
+  </div>
+</body>
+</html>
